@@ -32,6 +32,7 @@ Software applications, tools, and APIs you can use to solve audio-related proble
     - [Dolby.io Media Analyze API](https://dolby.io/products/analyze/) - services to analyze an audio file to identify codec, clipping, loudness, sound classification, silence, etc. Also has options force Speech, and Diagnostics.
 - **Apps**
     - [MATLAB DSP System Toolbox](https://www.mathworks.com/products/dsp-system.html) - application for designing, simulating, and analyzing signal processing systems
+    - [SunoPull Song Analyzer](https://sunopull.com/song-analyzer) - browser-based audio analysis tool for measuring BPM, musical key, integrated LUFS loudness, and spectral balance
 - **Python**
     - [Librosa](https://librosa.org/doc/latest/index.html) - python package for music and audio analysis
     - [PyAudio Analysis](https://github.com/tyiannak/pyAudioAnalysis) - python package for audio analysis and feature extraction
